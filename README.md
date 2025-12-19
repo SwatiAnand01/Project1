@@ -1,19 +1,25 @@
 # WeatherDashboard
-https://mamta-kri06.github.io/WeatherDashboard/
-webCSE project
+https://github.com/SwatiAnand01/Project1.git
 
-A clean and responsive weather dashboard that lets you search cities and view real-time weather details using OpenWeatherMap API.
+A clean and responsive weather dashboard that allows users to search for cities and view up-to-date weather information using the OpenWeatherMap API.
 
-## Features
-- Search weather by city name
-- Real-time temperature, humidity, wind, and conditions
-- Responsive UI with weather icons
-- Save and view favorite locations
+##Features
 
-## Tech Stack
-- HTML
-- CSS (Bootstrap)
-- JavaScript
-- OpenWeatherMap API
+* Search weather by city name
 
+* View real-time temperature, humidity, wind speed, and weather conditions
+
+* Responsive design with clear weather icons
+
+* Save and easily access favorite locations
+
+##Tech Stack
+
+HTML
+
+* CSS (Bootstrap)
+
+* JavaScript
+
+* OpenWeatherMap API
 
