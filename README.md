@@ -15,7 +15,7 @@ A clean and responsive weather dashboard that allows users to search for cities 
 
 ##Tech Stack
 
-HTML
+* HTML
 
 * CSS (Bootstrap)
 
